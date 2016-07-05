@@ -10,7 +10,7 @@ Restrictions: Cannot share a name with another character that you own.
 
 ## actions
 
-Type: Array of [[Action objects|action]]  
+Type: Object where the keys are action names and the values are [[Action objects|action]].  
 Editable: True  
 Restrictions: None
 
