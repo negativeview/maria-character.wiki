@@ -1,6 +1,6 @@
 # D20 Character
 
-Note that D20 Character is a strict superset of the [[Character]] class. Read that page as well to see what properties it picks up from there. This page will only detail the additions.
+Note that D20 Character is a strict superset of the [[Character|Home]] class. Read that page as well to see what properties it picks up from there. This page will only detail the additions.
 
 A D20 Character is a character built on a D20 system. This basically means D&D and Pathfinder for now. This class adds properties common to all, or at least the vast majority of those systems.
 
