@@ -14,6 +14,12 @@ Type: Function
 Editable: True  
 Description: The baseAC function is called with two arguments: `character` and `baseAC`. Character is the character in question, while baseAC is what the character currently believes its baseAC to be. You are expected to return the actual baseAC. You do not have to define this function if your item does not impact baseAC.
 
+## enabled
+
+Type: Boolean  
+Editable: True  
+Description: If true, this item is able to modify things like AC. This flag is meant to give you a quick and easy way to unequip an item. It's still on your character sheet, but doesn't *do* anything.
+
 ## name
 
 Type: String  
